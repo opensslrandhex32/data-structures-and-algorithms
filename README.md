@@ -4,6 +4,7 @@
 * [Тема 2. Бинарный поиск](binary-2) - [Условия](binary-2/README.md)
 * [Тема 3. Контейнеры (стек, очередь, дек)](containers-3) - [Условия](containers-3/README.md)
 * [Тема 4. Куча](heap-4) - [Условия](heap-4/README.md)
+* [Тема 5. Binary Search Tree](bst-5) - [Условия](bst-5/README.md)
 
 Курсовая:
 https://github.com/andrejgolubev/avl

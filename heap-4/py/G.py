@@ -22,8 +22,8 @@ while True:
         print(birth_time)
         break
 
-    current_time = birth_time
-    current_aquarium = aquarium
+    current_time = birth_time # 4 
+    current_aquarium = aquarium # 0 
     colony_sizes[aquarium] += 1
 
     next_birth_time = birth_time + max(1000 - colony_sizes[aquarium], 1)
