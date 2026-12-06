@@ -6,6 +6,8 @@
 * [Тема 4. Куча](heap-4) - [Условия](heap-4/README.md)
 * [Тема 5. Binary Search Tree](bst-5) - [Условия](bst-5/README.md)
 * [Тема 6. Невзвешенные графы, DFS и BFS](graphs-6) - [Условия](graphs-6/README.md)
+* [Тема 7. Взвешенные графы. Алгоритмы Дейкстры и Флойда](graphs-7) - [Условия](graphs-7/README.md)
+
 
 Курсовая:
 https://github.com/andrejgolubev/avl

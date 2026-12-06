@@ -1,8 +1,8 @@
 def dfs(vertex, graph, visited: set):
     visited.add(vertex)
     count = 1
-    for neighbor, edge in enumerate(graph[vertex]):
-        if edge and neighbor not in visited:
+    for neighbor, edgeExists in enumerate(graph[vertex]):
+        if edgeExists and neighbor not in visited:
             count += dfs(neighbor, graph, visited)
     return count
 

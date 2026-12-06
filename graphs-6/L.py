@@ -8,7 +8,7 @@ for _ in range(m):
     graph[first].append(second)
     graph[second].append(first)
 
-visited = {1} 
+visited = {1}
 queue = deque([1]) 
 while queue: 
     vertex = queue.popleft() 
