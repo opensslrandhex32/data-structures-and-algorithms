@@ -10,10 +10,10 @@ parent = [-1] * N
 parent[start] = start
 queue = deque([start])
 while queue and parent[finish] == -1: 
-    v = queue.popleft()
-    for neighbor, edgeExists in enumerate(graph[v]):
+    vertex = queue.popleft()
+    for neighbor, edgeExists in enumerate(graph[vertex]):
         if edgeExists and parent[neighbor] == -1:
-            parent[neighbor] = v
+            parent[neighbor] = vertex
             queue.append(neighbor)
 
 if parent[finish] == -1:

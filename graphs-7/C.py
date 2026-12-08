@@ -16,13 +16,12 @@ def dijkstra(graph, start, finish):
             break 
 
         visited.add(min_index) 
-        for i in range(n):
-            for neighbor, weight in enumerate(graph[min_index]): 
-                if weight >= 0: 
-                    new_dist = min_dist + weight 
-                    if new_dist < dist[neighbor]: 
-                        dist[neighbor] = new_dist 
-                        prev[neighbor] = min_index
+        for neighbor, weight in enumerate(graph[min_index]): 
+            if weight >= 0: 
+                new_dist = min_dist + weight 
+                if new_dist < dist[neighbor]: 
+                    dist[neighbor] = new_dist 
+                    prev[neighbor] = min_index
     return dist, prev
 
 
